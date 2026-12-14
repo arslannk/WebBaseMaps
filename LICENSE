@@ -1,0 +1,39 @@
+Web Basemaps for ArcGIS Pro – Freeware Licence
+
+Copyright (c) 2026 Arslan (github.com/arslannk). All rights reserved.
+
+1. Grant. You may download, install and use this add-in (the "Software") free
+   of charge, for personal, educational, government and commercial work.
+
+2. Redistribution. You may share unmodified copies of the official
+   WebBasemaps.esriAddinX file, or a link to the official release page, as
+   long as you charge nothing for it and do not remove this licence or the
+   author's name.
+
+3. Restrictions. You may not:
+   a) decompile, disassemble or reverse engineer the Software, except where
+      applicable law expressly permits this despite this restriction;
+   b) modify the Software or create derivative works from it;
+   c) sell, rent, sublicense or bundle the Software with a paid product
+      without the author's written permission.
+
+4. Third-party content. The Software only displays map tiles and imagery
+   that are served by third parties (Google, Esri, OpenStreetMap, CARTO,
+   Microsoft/Azure Maps, Mapbox and any custom sources you add). This licence
+   grants no rights to that content. You are solely responsible for
+   complying with each provider's terms of use, including Google's Terms of
+   Service and the OpenStreetMap Tile Usage Policy.
+
+5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+6. Limitation of liability. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT
+   OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+   ITS USE, INCLUDING ANY USE OF THIRD-PARTY MAP CONTENT.
+
+7. Termination. This licence ends automatically if you break its terms.
+
+Web Basemaps is not affiliated with or endorsed by Esri, Google, Microsoft,
+Mapbox, CARTO or the OpenStreetMap Foundation.
